@@ -1,7 +1,8 @@
-# dependencies
+# ────────────────
+# Dependencies
 node_modules
 
-# yarn
+# Yarn
 .yarn/*
 !.yarn/patches
 !.yarn/plugins
@@ -9,15 +10,49 @@ node_modules
 !.yarn/sdks
 !.yarn/versions
 
-# eslint
+# ────────────────
+# ESLint cache
 .eslintcache
 
-# misc
+# Misc
 .DS_Store
 
 # IDE
 .vscode
 .idea
 
-# cli
+# CLI build outputs
 dist
+.next
+out
+
+# ────────────────
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# ────────────────
+# Foundry (packages/foundry)
+packages/foundry/out/
+packages/foundry/cache/
+packages/foundry/broadcast/
+packages/foundry/lib/
+packages/foundry/.env
+
+# Hardhat (if you use it inside packages)
+packages/hardhat/cache/
+packages/hardhat/artifacts/
+
+# ────────────────
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ────────────────
+# OS
+Thumbs.db
